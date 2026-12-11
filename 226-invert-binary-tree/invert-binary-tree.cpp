@@ -5,6 +5,7 @@ public:
 
         if (root == NULL)
             return NULL;
+        if (root ->left == nullptr &&root ->right == nullptr)return root ;    
 
         TreeNode* temp = root->left;
         root->left = root->right;
