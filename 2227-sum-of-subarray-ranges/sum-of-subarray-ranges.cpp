@@ -4,11 +4,11 @@ public:
         long long ans = 0;
         int n = nums.size();
 
-        for (int i = 0; i < n; i++) {
+        for (int i = 0; i < n-1; i++) {
             int mini = nums[i];
             int maxi = nums[i];
 
-            for (int j = i; j < n; j++) {
+            for (int j = i+1; j < n; j++) {
                 mini = min(mini, nums[j]);
                 maxi = max(maxi, nums[j]);
 
