@@ -8,14 +8,12 @@ public:
             mp[x]++;
 
         }
-        for (int i = 0;i < n ;i++){
-
-        }
+        
         for (int i =0;i< s.size();i++){
             s1.insert (s[i]);
 
         }
-        int distinct_words = s1.size();
+        
         if (s1.size()<= k)return 0;
         int ans = 0 ;
         vector <int > frequency ;
