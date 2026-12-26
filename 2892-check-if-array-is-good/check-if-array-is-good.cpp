@@ -2,7 +2,7 @@ class Solution {
 public:
     bool isGood(vector<int>& nums) {
         int n =nums.size();
-        bool ans = false;
+        
         int maxi = *max_element (nums.begin(),nums.end());
         if (n!= maxi +1)return false;
         sort (nums.begin(),nums.end());
